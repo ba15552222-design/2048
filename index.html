@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>2048 — لعبة الأرقام</title>
+  <meta name="description" content="لعبة 2048 بالعربي: اسحب واجمع الأرقام لحد ما توصل لـ 2048. بتشتغل من غير نت.">
+  <meta name="theme-color" content="#faf8ef">
+
+  <link rel="manifest" href="manifest.json">
+  <link href="style/main.css" rel="stylesheet" type="text/css">
+  <link href="style/arabic.css" rel="stylesheet" type="text/css">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="2048">
+
+  <meta name="HandheldFriendly" content="True">
+  <meta name="MobileOptimized" content="320">
+  <meta name="viewport" content="width=device-width, target-densitydpi=160dpi, initial-scale=1.0, maximum-scale=1, user-scalable=no, minimal-ui, viewport-fit=cover">
+</head>
+<body>
+  <div class="container">
+    <div class="heading">
+      <div class="title-wrap">
+        <h1 class="title">2048</h1>
+        <p class="tagline">لعبة الأرقام</p>
+      </div>
+      <div class="scores-container">
+        <div class="score-container">0</div>
+        <div class="best-container">0</div>
+      </div>
+    </div>
+
+    <div class="above-game">
+      <p class="game-intro">اجمع الأرقام ووصل لبلاطة <strong dir="ltr">2048</strong></p>
+      <a class="restart-button">لعبة جديدة</a>
+    </div>
+
+    <div class="game-container">
+      <div class="game-message">
+        <p></p>
+        <div class="lower">
+          <a class="keep-playing-button">كمّل</a>
+          <a class="retry-button">من الأول</a>
+        </div>
+      </div>
+
+      <div class="grid-container">
+        <div class="grid-row">
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+        </div>
+        <div class="grid-row">
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+        </div>
+        <div class="grid-row">
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+        </div>
+        <div class="grid-row">
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+        </div>
+      </div>
+
+      <div class="tile-container">
+
+      </div>
+    </div>
+
+    <p class="game-explanation">
+      <strong class="important">إزاي تلعب:</strong> اسحب بإصبعك في أي اتجاه، أو استخدم <strong>أسهم الكيبورد</strong>. لما رقمين زي بعض يتلامسوا، بيتجمعوا في رقم واحد.
+    </p>
+    <hr>
+    <div class="credit">
+      <p>نسخة عبدالله</p>
+      <p>مبنية على لعبة <a href="https://github.com/gabrielecirulli/2048" target="_blank" rel="noopener">2048</a> لصاحبها Gabriele Cirulli</p>
+      <p>الرخصة MIT — نصها في ملف LICENSE.txt</p>
+      <p>الفكرة الأصلية من 1024 لـ Veewo Studio</p>
+      <p>ومفهوم قريب من Threes لـ Asher Vollmer</p>
+    </div>
+  </div>
+
+  <script src="js/bind_polyfill.js"></script>
+  <script src="js/classlist_polyfill.js"></script>
+  <script src="js/animframe_polyfill.js"></script>
+  <script src="js/keyboard_input_manager.js"></script>
+  <script src="js/html_actuator.js"></script>
+  <script src="js/grid.js"></script>
+  <script src="js/tile.js"></script>
+  <script src="js/local_storage_manager.js"></script>
+  <script src="js/game_manager.js"></script>
+  <script src="js/application.js"></script>
+  <script src="js/pwa.js"></script>
+</body>
+</html>
